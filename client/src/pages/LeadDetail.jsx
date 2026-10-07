@@ -293,6 +293,12 @@ export default function LeadDetail() {
               <span style={{ fontSize: '0.8em', color: 'var(--color-text-tertiary)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Corretor Responsável</span>
               <p style={{ margin: '4px 0 0 0', fontWeight: 600, color: '#FFFFFF' }}>{lead.corretor_nome || 'Fila Geral'}</p>
             </div>
+            {lead.faixa_renda && (
+              <div>
+                <span style={{ fontSize: '0.8em', color: 'var(--color-text-tertiary)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Renda Informada</span>
+                <p style={{ margin: '4px 0 0 0', fontWeight: 600, color: '#10B981' }}>{lead.faixa_renda}</p>
+              </div>
+            )}
             <div>
               <span style={{ fontSize: '0.8em', color: 'var(--color-text-tertiary)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>Observações Iniciais</span>
               <p style={{ margin: '4px 0 0 0', color: 'var(--color-text-secondary)', lineHeight: '1.5' }}>{lead.observacoes || 'Nenhuma observação registrada.'}</p>
